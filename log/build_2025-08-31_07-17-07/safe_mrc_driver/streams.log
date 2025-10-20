@@ -1,0 +1,35 @@
+[0.018s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver -- -j20 -l20
+[0.106s] [35m[1mConsolidate compiler generated dependencies of target safe_mrc[0m
+[0.122s] [ 50%] Built target safe_mrc
+[0.153s] [ 75%] [32mBuilding CXX object CMakeFiles/safe_mrc_node.dir/src/safe_mrc_node.cpp.o[0m
+[8.495s] [100%] [32m[1mLinking CXX executable safe_mrc_node[0m
+[8.916s] [100%] Built target safe_mrc_node
+[8.930s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver' returned '0': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver -- -j20 -l20
+[8.978s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver
+[8.990s] -- Install configuration: "Debug"
+[8.990s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/lib/safe_mrc_driver/libsafe_mrc.a
+[8.990s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/lib/safe_mrc_driver/safe_mrc_node
+[9.010s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/lib/safe_mrc_driver/safe_mrc_node" to ""
+[9.010s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include
+[9.010s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include/safe_mrc
+[9.010s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h
+[9.010s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include/safe_mrc/safe_mrc.hpp
+[9.010s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/launch
+[9.010s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/launch/debug_safe_mrc_node.py
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/launch/safe_mrc_driver.py
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/ament_index/resource_index/package_run_dependencies/safe_mrc_driver
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/ament_index/resource_index/parent_prefix_path/safe_mrc_driver
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/ament_prefix_path.sh
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/ament_prefix_path.dsv
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/path.sh
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/path.dsv
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.bash
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.sh
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.zsh
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.dsv
+[9.011s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/package.dsv
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/ament_index/resource_index/packages/safe_mrc_driver
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/cmake/safe_mrc_driverConfig.cmake
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/cmake/safe_mrc_driverConfig-version.cmake
+[9.011s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/package.xml
+[9.013s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver' returned '0': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver

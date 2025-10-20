@@ -1,0 +1,5 @@
+[0.019s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware -- -j20 -l20
+[0.065s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_node[0m
+[0.085s] [ 50%] [32mBuilding CXX object CMakeFiles/unitree_actuator_node.dir/src/unitree_actuator_node.cpp.o[0m
+[6.889s] [100%] [32m[1mLinking CXX executable unitree_actuator_node[0m
+[7.255s] [100%] Built target unitree_actuator_node

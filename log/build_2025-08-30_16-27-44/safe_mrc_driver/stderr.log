@@ -1,0 +1,24 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:[m[K In member function ‘[01m[Kbool safe_mrc::SafeMRC::unpackStream(std::vector<unsigned char>&, safe_mrc::State&)[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:142:18:[m[K [01;31m[Kerror: [m[Kreference to ‘[01m[KHEAD0[m[K’ is ambiguous
+  142 |     if(buf[idx]!=[01;31m[KHEAD0[m[K || buf[idx+1]!=HEAD1){ idx++; continue; }
+      |                  [01;31m[K^~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:9:19:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr const uint8_t safe_mrc::{anonymous}::HEAD0[m[K’
+    9 | constexpr uint8_t [01;36m[KHEAD0[m[K = 0xFE;
+      |                   [01;36m[K^~~~~[m[K
+In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:4[m[K:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h:59:19:[m[K [01;36m[Knote: [m[K                ‘[01m[Kconstexpr const uint8_t safe_mrc::HEAD0[m[K’
+   59 | constexpr uint8_t [01;36m[KHEAD0[m[K = 0xFE;
+      |                   [01;36m[K^~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:142:39:[m[K [01;31m[Kerror: [m[Kreference to ‘[01m[KHEAD1[m[K’ is ambiguous
+  142 |     if(buf[idx]!=HEAD0 || buf[idx+1]!=[01;31m[KHEAD1[m[K){ idx++; continue; }
+      |                                       [01;31m[K^~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:10:19:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr const uint8_t safe_mrc::{anonymous}::HEAD1[m[K’
+   10 | constexpr uint8_t [01;36m[KHEAD1[m[K = 0xEE;
+      |                   [01;36m[K^~~~~[m[K
+In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:4[m[K:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h:60:19:[m[K [01;36m[Knote: [m[K                ‘[01m[Kconstexpr const uint8_t safe_mrc::HEAD1[m[K’
+   60 | constexpr uint8_t [01;36m[KHEAD1[m[K = 0xEE;
+      |                   [01;36m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/safe_mrc.dir/build.make:76: CMakeFiles/safe_mrc.dir/src/safe_mrc.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/safe_mrc.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

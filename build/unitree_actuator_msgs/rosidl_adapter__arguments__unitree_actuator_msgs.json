@@ -1,0 +1,7 @@
+{
+  "package_name": "unitree_actuator_msgs",
+  "non_idl_tuples": [
+    "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/unitree_actuator_msgs:msg/MotorCmd.msg",
+    "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/unitree_actuator_msgs:msg/MotorState.msg"
+  ]
+}

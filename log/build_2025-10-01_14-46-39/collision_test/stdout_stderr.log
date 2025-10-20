@@ -1,0 +1,27 @@
+[35m[1mConsolidate compiler generated dependencies of target collision_test_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable collision_test_node[0m
+[100%] Built target collision_test_node
+-- Install configuration: "Debug"
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/lib/collision_test/collision_test_node
+-- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/lib/collision_test/collision_test_node" to ""
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/include
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/include/collision_test
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/include/collision_test/collision_test_node.hpp
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/launch
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/launch/collision_test.launch.py
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/ament_index/resource_index/package_run_dependencies/collision_test
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/ament_index/resource_index/parent_prefix_path/collision_test
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/environment/ament_prefix_path.sh
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/environment/path.sh
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/environment/path.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/local_setup.bash
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/local_setup.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/local_setup.zsh
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/local_setup.dsv
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/package.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/ament_index/resource_index/packages/collision_test
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/cmake/collision_testConfig.cmake
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/cmake/collision_testConfig-version.cmake
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test/share/collision_test/package.xml

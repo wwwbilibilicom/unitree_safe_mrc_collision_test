@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsafe_mrc.a CMakeFiles/safe_mrc.dir/src/safe_mrc.cpp.o
+/usr/bin/ranlib libsafe_mrc.a

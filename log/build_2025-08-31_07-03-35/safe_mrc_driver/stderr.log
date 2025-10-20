@@ -1,0 +1,7 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:[m[K In member function ‘[01m[Kbool safe_mrc::SafeMRC::unpackStream(std::vector<unsigned char>&, safe_mrc::State&)[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:149:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfull[m[K’ was not declared in this scope
+  149 |     [01;31m[Kfull[m[K count++;
+      |     [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/safe_mrc.dir/build.make:76: CMakeFiles/safe_mrc.dir/src/safe_mrc.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/safe_mrc.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

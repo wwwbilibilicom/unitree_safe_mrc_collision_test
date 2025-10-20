@@ -1,0 +1,26 @@
+[0.022s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test': CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test -- -j20 -l20
+[0.086s] [35m[1mConsolidate compiler generated dependencies of target collision_test_node[0m
+[0.109s] [ 50%] [32mBuilding CXX object CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o[0m
+[2.872s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::controlLoop()[m[K’:
+[2.872s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:216:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+[2.872s]   216 |     [01;31m[Kfreq_calculator_[m[K.sampleFrequency();
+[2.872s]       |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.881s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishEmergencyStop()[m[K’:
+[2.881s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:302:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+[2.881s]   302 |   motor_cmd.frequency = [01;31m[Kfreq_calculator_[m[K.getFrequency();
+[2.881s]       |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.881s] 
+[2.889s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishMotorNormalCommands()[m[K’:
+[2.889s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:319:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+[2.889s]   319 |   motor_cmd.frequency = [01;31m[Kfreq_calculator_[m[K.getFrequency();
+[2.889s]       |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.889s] 
+[2.895s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishResetMotorCommands()[m[K’:
+[2.895s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:336:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+[2.896s]   336 |   motor_cmd.frequency = [01;31m[Kfreq_calculator_[m[K.getFrequency();
+[2.896s]       |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.896s] 
+[7.092s] gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+[7.093s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+[7.093s] gmake: *** [Makefile:146: all] Error 2
+[7.095s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test' returned '2': CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test -- -j20 -l20

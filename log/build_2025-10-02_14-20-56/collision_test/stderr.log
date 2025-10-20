@@ -1,0 +1,78 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:85:39:[m[K [01;35m[Kwarning: [m[Kmulti-character character constant [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmultichar-Wmultichar]8;;[m[K]
+   85 | _ = this->get_parameter([01;35m[K'kp'[m[K).as_double();
+      |                         [01;35m[K^~~~[m[K
+
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:86:43:[m[K [01;35m[Kwarning: [m[Kmulti-character character constant [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmultichar-Wmultichar]8;;[m[K]
+   86 | _ = this->get_parameter([01;35m[K'kd'[m[K).as_double();
+      |                         [01;35m[K^~~~[m[K
+
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In constructor ‘[01m[KUnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::CollisionTestNode()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:85:38:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KUnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::get_parameter(int)[m[K’
+   85 | p_ = [01;31m[Kthis->get_parameter('kp')[m[K.as_double();
+      |      [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> bool rclcpp::Node::get_parameter(const string&, ParameterT&) const[m[K’
+  683 |   [01;36m[Kget_parameter[m[K(const std::string & name, ParameterT & parameter) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:85:38:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+   85 | p_ = [01;36m[Kthis->get_parameter('kp')[m[K.as_double();
+      |      [01;36m[K~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Parameter rclcpp::Node::get_parameter(const string&) const[m[K’
+  647 |   [01;36m[Kget_parameter[m[K(const std::string & name) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kint[m[K’ to ‘[01m[Kconst string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+  647 | ter([01;36m[Kconst std::string & name[m[K) const;
+      |     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Node::get_parameter(const string&, rclcpp::Parameter&) const[m[K’
+  666 |   [01;36m[Kget_parameter[m[K(const std::string & name, rclcpp::Parameter & parameter) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:86:42:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KUnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::get_parameter(int)[m[K’
+   86 | d_ = [01;31m[Kthis->get_parameter('kd')[m[K.as_double();
+      |      [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> bool rclcpp::Node::get_parameter(const string&, ParameterT&) const[m[K’
+  683 |   [01;36m[Kget_parameter[m[K(const std::string & name, ParameterT & parameter) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:86:42:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+   86 | d_ = [01;36m[Kthis->get_parameter('kd')[m[K.as_double();
+      |      [01;36m[K~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Parameter rclcpp::Node::get_parameter(const string&) const[m[K’
+  647 |   [01;36m[Kget_parameter[m[K(const std::string & name) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kint[m[K’ to ‘[01m[Kconst string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+  647 | ter([01;36m[Kconst std::string & name[m[K) const;
+      |     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Node::get_parameter(const string&, rclcpp::Parameter&) const[m[K’
+  666 |   [01;36m[Kget_parameter[m[K(const std::string & name, rclcpp::Parameter & parameter) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

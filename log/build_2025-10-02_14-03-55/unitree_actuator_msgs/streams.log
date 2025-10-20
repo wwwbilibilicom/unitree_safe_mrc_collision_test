@@ -1,0 +1,244 @@
+[0.016s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs -- -j20 -l20
+[0.050s] -- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.191s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.193s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.196s] -- Found rosidl_adapter: 3.1.3 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.248s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.570s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.779s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.034s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.076s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.127s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.127s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.128s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.141s] -- Found ament_lint_auto: 0.12.4 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.161s] -- Added test 'lint_cmake' to check CMake code style
+[1.162s] -- Added test 'xmllint' to check XML markup files
+[1.166s] -- Configuring done
+[1.208s] -- Generating done
+[1.214s] -- Build files have been written to: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs
+[1.251s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.260s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.276s] [  5%] Built target ament_cmake_python_copy_unitree_actuator_msgs
+[1.524s] running egg_info
+[1.526s] writing unitree_actuator_msgs.egg-info/PKG-INFO
+[1.526s] writing dependency_links to unitree_actuator_msgs.egg-info/dependency_links.txt
+[1.526s] writing top-level names to unitree_actuator_msgs.egg-info/top_level.txt
+[1.530s] reading manifest file 'unitree_actuator_msgs.egg-info/SOURCES.txt'
+[1.530s] writing manifest file 'unitree_actuator_msgs.egg-info/SOURCES.txt'
+[1.533s] [  5%] Built target unitree_actuator_msgs__cpp
+[1.549s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.549s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.549s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.596s] [ 12%] Built target ament_cmake_python_build_unitree_actuator_msgs_egg
+[1.602s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_generator_c[0m
+[1.623s] [ 17%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_generator_c.dir/rosidl_generator_c/unitree_actuator_msgs/msg/detail/motor_cmd__functions.c.o[0m
+[1.623s] [ 17%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_generator_c.dir/rosidl_generator_c/unitree_actuator_msgs/msg/detail/motor_state__functions.c.o[0m
+[1.684s] [ 20%] [32m[1mLinking C shared library libunitree_actuator_msgs__rosidl_generator_c.so[0m
+[1.736s] [ 20%] Built target unitree_actuator_msgs__rosidl_generator_c
+[1.748s] [ 23%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.748s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.753s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.838s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_cpp[0m
+[1.853s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_introspection_cpp[0m
+[1.854s] [ 33%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_actuator_msgs/msg/motor_state__type_support.cpp.o[0m
+[1.854s] [ 33%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_actuator_msgs/msg/motor_cmd__type_support.cpp.o[0m
+[1.862s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[1.877s] [ 38%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_actuator_msgs/msg/detail/motor_cmd__type_support.cpp.o[0m
+[1.877s] [ 38%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_actuator_msgs/msg/detail/motor_state__type_support.cpp.o[0m
+[1.889s] [ 43%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_actuator_msgs/msg/detail/dds_fastrtps/motor_state__type_support.cpp.o[0m
+[1.890s] [ 43%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_actuator_msgs/msg/detail/dds_fastrtps/motor_cmd__type_support.cpp.o[0m
+[2.029s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_c[0m
+[2.054s] [ 48%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_actuator_msgs/msg/motor_state__type_support.cpp.o[0m
+[2.054s] [ 48%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_actuator_msgs/msg/motor_cmd__type_support.cpp.o[0m
+[2.082s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_introspection_c[0m
+[2.098s] [ 51%] [32m[1mLinking CXX shared library libunitree_actuator_msgs__rosidl_typesupport_c.so[0m
+[2.100s] [ 53%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_actuator_msgs/msg/detail/motor_cmd__type_support.c.o[0m
+[2.105s] [ 56%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_actuator_msgs/msg/detail/motor_state__type_support.c.o[0m
+[2.113s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_fastrtps_c[0m
+[2.140s] [ 61%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_actuator_msgs/msg/detail/motor_cmd__type_support_c.cpp.o[0m
+[2.144s] [ 61%] [32mBuilding CXX object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_actuator_msgs/msg/detail/motor_state__type_support_c.cpp.o[0m
+[2.163s] [ 64%] [32m[1mLinking C shared library libunitree_actuator_msgs__rosidl_typesupport_introspection_c.so[0m
+[2.169s] [ 64%] Built target unitree_actuator_msgs__rosidl_typesupport_c
+[2.224s] [ 64%] Built target unitree_actuator_msgs__rosidl_typesupport_introspection_c
+[2.295s] [ 66%] [32m[1mLinking CXX shared library libunitree_actuator_msgs__rosidl_typesupport_cpp.so[0m
+[2.378s] [ 66%] Built target unitree_actuator_msgs__rosidl_typesupport_cpp
+[2.395s] [ 69%] [32m[1mLinking CXX shared library libunitree_actuator_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[2.459s] [ 69%] Built target unitree_actuator_msgs__rosidl_typesupport_introspection_cpp
+[2.558s] [ 71%] [32m[1mLinking CXX shared library libunitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.657s] [ 71%] Built target unitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp
+[2.662s] [ 74%] [32m[1mLinking CXX shared library libunitree_actuator_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[2.775s] [ 74%] Built target unitree_actuator_msgs__rosidl_typesupport_fastrtps_c
+[2.804s] [ 74%] Built target unitree_actuator_msgs
+[2.832s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.334s] [ 76%] Built target unitree_actuator_msgs__py
+[3.347s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_generator_py[0m
+[3.364s] [ 79%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_generator_py.dir/rosidl_generator_py/unitree_actuator_msgs/msg/_motor_state_s.c.o[0m
+[3.367s] [ 82%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_generator_py.dir/rosidl_generator_py/unitree_actuator_msgs/msg/_motor_cmd_s.c.o[0m
+[3.507s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/unitree_actuator_msgs/libunitree_actuator_msgs__rosidl_generator_py.so[0m
+[3.554s] [ 84%] Built target unitree_actuator_msgs__rosidl_generator_py
+[3.568s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[3.569s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[3.569s] [35m[1mConsolidate compiler generated dependencies of target unitree_actuator_msgs__rosidl_typesupport_c__pyext[0m
+[3.582s] [ 87%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/unitree_actuator_msgs/_unitree_actuator_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.584s] [ 89%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/unitree_actuator_msgs/_unitree_actuator_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[3.584s] [ 92%] [32mBuilding C object CMakeFiles/unitree_actuator_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/unitree_actuator_msgs/_unitree_actuator_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.679s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.692s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.728s] [100%] [32m[1mLinking C shared library rosidl_generator_py/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.732s] [100%] Built target unitree_actuator_msgs__rosidl_typesupport_introspection_c__pyext
+[3.738s] [100%] Built target unitree_actuator_msgs__rosidl_typesupport_c__pyext
+[3.776s] [100%] Built target unitree_actuator_msgs__rosidl_typesupport_fastrtps_c__pyext
+[3.792s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs -- -j20 -l20
+[3.904s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs
+[3.914s] -- Install configuration: "Debug"
+[3.914s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/ament_index/resource_index/rosidl_interfaces/unitree_actuator_msgs
+[3.914s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs
+[3.914s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg
+[3.914s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/motor_cmd.h
+[3.914s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/motor_state.h
+[3.914s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail
+[3.914s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__functions.h
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__functions.h
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__type_support.h
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__type_support.h
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__functions.c
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__struct.h
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__functions.c
+[3.915s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__struct.h
+[3.915s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.915s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/library_path.sh
+[3.916s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/library_path.dsv
+[3.916s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_generator_c.so
+[3.916s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_generator_c.so" to ""
+[3.916s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs
+[3.916s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg
+[3.916s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.916s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail
+[3.916s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__rosidl_typesupport_fastrtps_c.h
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_c.h
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_fastrtps_c.so
+[3.917s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[3.917s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs
+[3.917s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg
+[3.917s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.917s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__rosidl_typesupport_introspection_c.h
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__rosidl_typesupport_introspection_c.h
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__type_support.c
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__type_support.c
+[3.917s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_introspection_c.so
+[3.917s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_introspection_c.so" to ""
+[3.918s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_c.so
+[3.918s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_c.so" to ""
+[3.918s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs
+[3.918s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg
+[3.918s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/motor_state.hpp
+[3.918s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/motor_cmd.hpp
+[3.919s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__builder.hpp
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__struct.hpp
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__builder.hpp
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__traits.hpp
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__struct.hpp
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__traits.hpp
+[3.919s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs
+[3.919s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg
+[3.919s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail
+[3.919s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.920s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/dds_fastrtps
+[3.920s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[3.920s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.920s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.920s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.921s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs
+[3.921s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg
+[3.921s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail
+[3.921s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__type_support.cpp
+[3.921s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__rosidl_typesupport_introspection_cpp.hpp
+[3.921s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_state__rosidl_typesupport_introspection_cpp.hpp
+[3.921s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/include/unitree_actuator_msgs/unitree_actuator_msgs/msg/detail/motor_cmd__type_support.cpp
+[3.921s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_introspection_cpp.so
+[3.922s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[3.922s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_cpp.so
+[3.922s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_typesupport_cpp.so" to ""
+[3.922s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/pythonpath.sh
+[3.922s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/pythonpath.dsv
+[3.922s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs-0.0.0-py3.10.egg-info
+[3.922s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[3.923s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.923s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/_unitree_actuator_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/_unitree_actuator_msgs_s.ep.rosidl_typesupport_c.c
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/_unitree_actuator_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.924s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/_motor_cmd.py
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/_motor_state_s.c
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/_motor_state.py
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/_motor_cmd_s.c
+[3.924s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/__init__.py
+[3.925s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/libunitree_actuator_msgs__rosidl_generator_py.so
+[3.925s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/__init__.py
+[3.988s] Listing '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs'...
+[3.988s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/__init__.py'...
+[3.988s] Listing '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg'...
+[3.988s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/__init__.py'...
+[3.988s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/_motor_cmd.py'...
+[3.988s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/msg/_motor_state.py'...
+[3.995s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.995s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.995s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.995s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.995s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.996s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages/unitree_actuator_msgs/unitree_actuator_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.996s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_generator_py.so
+[3.996s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib/libunitree_actuator_msgs__rosidl_generator_py.so" to ""
+[3.997s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/msg/MotorCmd.idl
+[3.997s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/msg/MotorState.idl
+[3.997s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/msg/MotorCmd.msg
+[3.997s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/msg/MotorState.msg
+[3.997s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/ament_index/resource_index/package_run_dependencies/unitree_actuator_msgs
+[3.997s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/ament_index/resource_index/parent_prefix_path/unitree_actuator_msgs
+[3.997s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/ament_prefix_path.sh
+[3.997s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/ament_prefix_path.dsv
+[3.998s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/path.sh
+[3.998s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/environment/path.dsv
+[3.998s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/local_setup.bash
+[3.998s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/local_setup.sh
+[3.998s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/local_setup.zsh
+[3.999s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/local_setup.dsv
+[3.999s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/package.dsv
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/ament_index/resource_index/packages/unitree_actuator_msgs
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_generator_cExport.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_generator_cExport-debug.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_typesupport_fastrtps_cExport-debug.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_introspection_cExport-debug.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_cExport.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_cExport-debug.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_generator_cppExport.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.999s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_typesupport_fastrtps_cppExport-debug.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_introspection_cppExport-debug.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_cppExport.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgs__rosidl_typesupport_cppExport-debug.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_generator_pyExport.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/export_unitree_actuator_msgs__rosidl_generator_pyExport-debug.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/rosidl_cmake-extras.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.000s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.001s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.001s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.001s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgsConfig.cmake
+[4.001s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/cmake/unitree_actuator_msgsConfig-version.cmake
+[4.001s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/share/unitree_actuator_msgs/package.xml
+[4.006s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_msgs

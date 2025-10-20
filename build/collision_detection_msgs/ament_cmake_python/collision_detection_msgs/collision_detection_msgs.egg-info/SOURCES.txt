@@ -1,0 +1,8 @@
+setup.py
+collision_detection_msgs/__init__.py
+collision_detection_msgs.egg-info/PKG-INFO
+collision_detection_msgs.egg-info/SOURCES.txt
+collision_detection_msgs.egg-info/dependency_links.txt
+collision_detection_msgs.egg-info/top_level.txt
+collision_detection_msgs/msg/__init__.py
+collision_detection_msgs/msg/_collision_detection.py

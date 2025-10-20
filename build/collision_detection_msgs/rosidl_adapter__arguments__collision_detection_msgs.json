@@ -1,0 +1,6 @@
+{
+  "package_name": "collision_detection_msgs",
+  "non_idl_tuples": [
+    "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_detection_msgs:msg/CollisionDetection.msg"
+  ]
+}

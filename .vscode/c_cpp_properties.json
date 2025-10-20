@@ -1,0 +1,39 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/safe_mrc_driver/include/**",
+                "${workspaceFolder}/collision_test/include/**",
+                "${workspaceFolder}/safe_mrc_msgs/include/**",
+                "${workspaceFolder}/unitree_actuator_msgs/include/**",
+                "${workspaceFolder}/unitree_actuator_hardware/include/**",
+                "${workspaceFolder}/collision_detection_msgs/include/**",
+                "/usr/include/**",
+                "/usr/local/include/**",
+                "/opt/ros/humble/include/**",
+                "/opt/ros/humble/include/std_msgs/**",
+                "/opt/ros/humble/include/diagnostic_msgs/**",
+                "/opt/ros/humble/include/std_srvs/**"
+            ],
+            "defines": [
+                "DEBUG",
+                "ROS2_DEBUG"
+            ],
+            "compilerPath": "/usr/bin/g++",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x64",
+            "compileCommands": "${workspaceFolder}/build/safe_mrc_driver/compile_commands.json",
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/**",
+                    "/opt/ros/humble/include/**"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}

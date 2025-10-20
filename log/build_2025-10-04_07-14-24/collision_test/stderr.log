@@ -1,0 +1,8 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishCollisionDetectionMsg()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:303:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct collision_detection_msgs::msg::CollisionDetection_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kmotor_feature[m[K’; did you mean ‘[01m[Kset__feature[m[K’?
+  303 |     msg.[01;31m[Kmotor_feature[m[K = collision_detection_feature_;
+      |         [01;31m[K^~~~~~~~~~~~~[m[K
+      |         [32m[Kset__feature[m[K
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

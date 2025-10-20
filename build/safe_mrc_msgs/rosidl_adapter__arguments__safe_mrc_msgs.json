@@ -1,0 +1,7 @@
+{
+  "package_name": "safe_mrc_msgs",
+  "non_idl_tuples": [
+    "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_msgs:msg/MRCCmd.msg",
+    "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_msgs:msg/MRCState.msg"
+  ]
+}

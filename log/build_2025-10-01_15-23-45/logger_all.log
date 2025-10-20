@@ -1,0 +1,178 @@
+[0.205s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'unitree_actuator_hardware', '--cmake-args', '-DCMAKE_BUILD_TYPE=Debug']
+[0.205s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['unitree_actuator_hardware'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=['-DCMAKE_BUILD_TYPE=Debug'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7d0f0c6dfd00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d0f0ce0baf0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d0f0ce0baf0>>, mixin_verb=('build',))
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.229s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.229s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.229s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(collision_test) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'collision_test' with type 'ros.ament_cmake' and name 'collision_test'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_driver) by extension 'ros'
+[0.244s] DEBUG:colcon.colcon_core.package_identification:Package 'safe_mrc_driver' with type 'ros.ament_cmake' and name 'safe_mrc_driver'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(safe_mrc_msgs) by extension 'ros'
+[0.244s] DEBUG:colcon.colcon_core.package_identification:Package 'safe_mrc_msgs' with type 'ros.ament_cmake' and name 'safe_mrc_msgs'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_hardware) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package 'unitree_actuator_hardware' with type 'ros.ament_cmake' and name 'unitree_actuator_hardware'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(unitree_actuator_msgs) by extension 'ros'
+[0.246s] DEBUG:colcon.colcon_core.package_identification:Package 'unitree_actuator_msgs' with type 'ros.ament_cmake' and name 'unitree_actuator_msgs'
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.282s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'safe_mrc_msgs' in 'safe_mrc_msgs'
+[0.282s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'unitree_actuator_msgs' in 'unitree_actuator_msgs'
+[0.282s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'collision_test' in 'collision_test'
+[0.282s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'safe_mrc_driver' in 'safe_mrc_driver'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Debug']'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'cmake_target' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'unitree_actuator_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.283s] DEBUG:colcon.colcon_core.verb:Building package 'unitree_actuator_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Debug'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware', 'merge_install': False, 'path': '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/unitree_actuator_hardware', 'symlink_install': False, 'test_result_base': None}
+[0.283s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.285s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.286s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/unitree_actuator_hardware' with build type 'ament_cmake'
+[0.286s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/unitree_actuator_hardware'
+[0.291s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.292s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.292s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.310s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware': CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware -- -j20 -l20
+[12.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware' returned '0': CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware -- -j20 -l20
+[12.236s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware': CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware
+[12.265s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(unitree_actuator_hardware)
+[12.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware' returned '0': CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware
+[12.272s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware' for CMake module files
+[12.273s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware' for CMake config files
+[12.273s] Level 1:colcon.colcon_core.shell:create_environment_hook('unitree_actuator_hardware', 'cmake_prefix_path')
+[12.274s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/cmake_prefix_path.ps1'
+[12.274s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/cmake_prefix_path.dsv'
+[12.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/cmake_prefix_path.sh'
+[12.276s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib'
+[12.276s] Level 1:colcon.colcon_core.shell:create_environment_hook('unitree_actuator_hardware', 'ld_library_path_lib')
+[12.276s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/ld_library_path_lib.ps1'
+[12.276s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/ld_library_path_lib.dsv'
+[12.277s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/ld_library_path_lib.sh'
+[12.277s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/bin'
+[12.277s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/pkgconfig/unitree_actuator_hardware.pc'
+[12.278s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/python3.10/site-packages'
+[12.278s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/bin'
+[12.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.ps1'
+[12.279s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.dsv'
+[12.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.sh'
+[12.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.bash'
+[12.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.zsh'
+[12.281s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/colcon-core/packages/unitree_actuator_hardware)
+[12.313s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(unitree_actuator_hardware)
+[12.315s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware' for CMake module files
+[12.315s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware' for CMake config files
+[12.315s] Level 1:colcon.colcon_core.shell:create_environment_hook('unitree_actuator_hardware', 'cmake_prefix_path')
+[12.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/cmake_prefix_path.ps1'
+[12.317s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/cmake_prefix_path.dsv'
+[12.317s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/cmake_prefix_path.sh'
+[12.318s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib'
+[12.318s] Level 1:colcon.colcon_core.shell:create_environment_hook('unitree_actuator_hardware', 'ld_library_path_lib')
+[12.319s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/ld_library_path_lib.ps1'
+[12.320s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/ld_library_path_lib.dsv'
+[12.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/hook/ld_library_path_lib.sh'
+[12.320s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/bin'
+[12.321s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/pkgconfig/unitree_actuator_hardware.pc'
+[12.321s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/python3.10/site-packages'
+[12.321s] Level 1:colcon.colcon_core.environment:checking '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/bin'
+[12.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.ps1'
+[12.322s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.dsv'
+[12.323s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.sh'
+[12.323s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.bash'
+[12.323s] INFO:colcon.colcon_core.shell:Creating package script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.zsh'
+[12.324s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/colcon-core/packages/unitree_actuator_hardware)
+[12.324s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.325s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.325s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[12.325s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[12.331s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[12.331s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.331s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.331s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[12.336s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[12.337s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[12.339s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/local_setup.ps1'
+[12.342s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/_local_setup_util_ps1.py'
+[12.344s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/setup.ps1'
+[12.347s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/local_setup.sh'
+[12.348s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/_local_setup_util_sh.py'
+[12.348s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/setup.sh'
+[12.350s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/local_setup.bash'
+[12.350s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/setup.bash'
+[12.352s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/local_setup.zsh'
+[12.353s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/setup.zsh'

@@ -1,0 +1,32 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/safe_mrc.dir/src/safe_mrc.cpp.o[0m
+[ 50%] [32m[1mLinking CXX static library libsafe_mrc.a[0m
+[ 50%] Built target safe_mrc
+[35m[1mConsolidate compiler generated dependencies of target safe_mrc_node[0m
+[ 75%] [32m[1mLinking CXX executable safe_mrc_node[0m
+[100%] Built target safe_mrc_node
+-- Install configuration: "Debug"
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/lib/safe_mrc_driver/libsafe_mrc.a
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/lib/safe_mrc_driver/safe_mrc_node
+-- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/lib/safe_mrc_driver/safe_mrc_node" to ""
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include/safe_mrc
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/include/safe_mrc/safe_mrc.hpp
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/launch
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/launch/debug_safe_mrc_node.py
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/launch/safe_mrc_driver.py
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/ament_index/resource_index/package_run_dependencies/safe_mrc_driver
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/ament_index/resource_index/parent_prefix_path/safe_mrc_driver
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/ament_prefix_path.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/path.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/environment/path.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.bash
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.zsh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/local_setup.dsv
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/package.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/ament_index/resource_index/packages/safe_mrc_driver
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/cmake/safe_mrc_driverConfig.cmake
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/cmake/safe_mrc_driverConfig-version.cmake
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver/share/safe_mrc_driver/package.xml

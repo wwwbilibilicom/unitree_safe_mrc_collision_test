@@ -1,0 +1,156 @@
+[0.000000] (-) TimerEvent: {}
+[0.000323] (-) JobUnselected: {'identifier': 'safe_mrc_driver'}
+[0.000788] (-) JobUnselected: {'identifier': 'safe_mrc_msgs'}
+[0.000878] (-) JobUnselected: {'identifier': 'unitree_actuator_hardware'}
+[0.000923] (-) JobUnselected: {'identifier': 'unitree_actuator_msgs'}
+[0.001135] (collision_test) JobQueued: {'identifier': 'collision_test', 'dependencies': OrderedDict([('safe_mrc_msgs', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs'), ('unitree_actuator_msgs', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs')])}
+[0.001188] (collision_test) JobStarted: {'identifier': 'collision_test'}
+[0.015624] (collision_test) JobProgress: {'identifier': 'collision_test', 'progress': 'cmake'}
+[0.016093] (collision_test) JobProgress: {'identifier': 'collision_test', 'progress': 'build'}
+[0.016638] (collision_test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test', '--', '-j20', '-l20'], 'cwd': '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '8ac584b3d38c'), ('GIT_ASKPASS', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.103.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-e2d4c20a-284b-4bc1-ba8d-8ae09e353bde.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-9d71ddb6-5cf0-4f31-9e77-33718a598820.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-9d71ddb6-5cf0-4f31-9e77-33718a598820.sock","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', 'unix:0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f3fe75edbad21300.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/c2122a53b9b1baa05d83f6c1c51bde00/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-9e15a8b947.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-9d71ddb6-5cf0-4f31-9e77-33718a598820.sock'), ('AMENT_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/collision_test'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/opt/ros/humble')]), 'shell': False}
+[0.065212] (collision_test) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target collision_test_node\x1b[0m\n'}
+[0.082051] (collision_test) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o\x1b[0m\n'}
+[0.099926] (-) TimerEvent: {}
+[0.200276] (-) TimerEvent: {}
+[0.227870] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:85:39:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmulti-character character constant [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmultichar\x07-Wmultichar\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[0.228348] (collision_test) StderrLine: {'line': b"   85 | _ = this->get_parameter(\x1b[01;35m\x1b[K'kp'\x1b[m\x1b[K).as_double();\n"}
+[0.228478] (collision_test) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[0.228578] (collision_test) StderrLine: {'line': b'\n'}
+[0.228664] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:86:43:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kmulti-character character constant [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmultichar\x07-Wmultichar\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[0.228753] (collision_test) StderrLine: {'line': b"   86 | _ = this->get_parameter(\x1b[01;35m\x1b[K'kd'\x1b[m\x1b[K).as_double();\n"}
+[0.228849] (collision_test) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[0.228936] (collision_test) StderrLine: {'line': b'\n'}
+[0.300467] (-) TimerEvent: {}
+[0.401044] (-) TimerEvent: {}
+[0.501588] (-) TimerEvent: {}
+[0.602053] (-) TimerEvent: {}
+[0.702557] (-) TimerEvent: {}
+[0.803033] (-) TimerEvent: {}
+[0.903402] (-) TimerEvent: {}
+[1.003800] (-) TimerEvent: {}
+[1.104203] (-) TimerEvent: {}
+[1.204518] (-) TimerEvent: {}
+[1.304819] (-) TimerEvent: {}
+[1.405131] (-) TimerEvent: {}
+[1.505413] (-) TimerEvent: {}
+[1.605741] (-) TimerEvent: {}
+[1.706114] (-) TimerEvent: {}
+[1.806506] (-) TimerEvent: {}
+[1.906865] (-) TimerEvent: {}
+[2.007195] (-) TimerEvent: {}
+[2.107548] (-) TimerEvent: {}
+[2.208171] (-) TimerEvent: {}
+[2.308641] (-) TimerEvent: {}
+[2.387565] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KUnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::CollisionTestNode()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.387802] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:85:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KUnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::get_parameter(int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.387911] (collision_test) StderrLine: {'line': b"   85 | p_ = \x1b[01;31m\x1b[Kthis->get_parameter('kp')\x1b[m\x1b[K.as_double();\n"}
+[2.388015] (collision_test) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.388111] (collision_test) StderrLine: {'line': b'\n'}
+[2.388198] (collision_test) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[2.388286] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[2.388371] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[2.388455] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3\x1b[m\x1b[K,\n'}
+[2.388538] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1\x1b[m\x1b[K:\n'}
+[2.388621] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class ParameterT> bool rclcpp::Node::get_parameter(const string&, ParameterT&) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.388704] (collision_test) StderrLine: {'line': b'  683 |   \x1b[01;36m\x1b[Kget_parameter\x1b[m\x1b[K(const std::string & name, ParameterT & parameter) const;\n'}
+[2.388786] (collision_test) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.388867] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.389519] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:85:38:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 1 provided\n'}
+[2.389751] (collision_test) StderrLine: {'line': b"   85 | p_ = \x1b[01;36m\x1b[Kthis->get_parameter('kp')\x1b[m\x1b[K.as_double();\n"}
+[2.389846] (collision_test) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.389931] (collision_test) StderrLine: {'line': b'\n'}
+[2.390024] (collision_test) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[2.390110] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[2.390193] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[2.390275] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3\x1b[m\x1b[K,\n'}
+[2.390355] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1\x1b[m\x1b[K:\n'}
+[2.390432] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Parameter rclcpp::Node::get_parameter(const string&) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.390514] (collision_test) StderrLine: {'line': b'  647 |   \x1b[01;36m\x1b[Kget_parameter\x1b[m\x1b[K(const std::string & name) const;\n'}
+[2.390595] (collision_test) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.390675] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kconst string&\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<char>&\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[2.390773] (collision_test) StderrLine: {'line': b'  647 | ter(\x1b[01;36m\x1b[Kconst std::string & name\x1b[m\x1b[K) const;\n'}
+[2.390860] (collision_test) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[2.390939] (collision_test) StderrLine: {'line': b'\n'}
+[2.391035] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool rclcpp::Node::get_parameter(const string&, rclcpp::Parameter&) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.391130] (collision_test) StderrLine: {'line': b'  666 |   \x1b[01;36m\x1b[Kget_parameter\x1b[m\x1b[K(const std::string & name, rclcpp::Parameter & parameter) const;\n'}
+[2.391214] (collision_test) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.391296] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 1 provided\n'}
+[2.391380] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:86:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KUnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::get_parameter(int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.391474] (collision_test) StderrLine: {'line': b"   86 | d_ = \x1b[01;31m\x1b[Kthis->get_parameter('kd')\x1b[m\x1b[K.as_double();\n"}
+[2.391571] (collision_test) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.391660] (collision_test) StderrLine: {'line': b'\n'}
+[2.391751] (collision_test) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[2.391910] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[2.391991] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[2.392043] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3\x1b[m\x1b[K,\n'}
+[2.392084] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1\x1b[m\x1b[K:\n'}
+[2.392121] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class ParameterT> bool rclcpp::Node::get_parameter(const string&, ParameterT&) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.392159] (collision_test) StderrLine: {'line': b'  683 |   \x1b[01;36m\x1b[Kget_parameter\x1b[m\x1b[K(const std::string & name, ParameterT & parameter) const;\n'}
+[2.392196] (collision_test) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.392233] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:683:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.392272] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:86:42:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 1 provided\n'}
+[2.392308] (collision_test) StderrLine: {'line': b"   86 | d_ = \x1b[01;36m\x1b[Kthis->get_parameter('kd')\x1b[m\x1b[K.as_double();\n"}
+[2.392359] (collision_test) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[2.392395] (collision_test) StderrLine: {'line': b'\n'}
+[2.392432] (collision_test) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[2.392468] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[2.392503] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[2.392537] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:3\x1b[m\x1b[K,\n'}
+[2.392571] (collision_test) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1\x1b[m\x1b[K:\n'}
+[2.392605] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Parameter rclcpp::Node::get_parameter(const string&) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.392644] (collision_test) StderrLine: {'line': b'  647 |   \x1b[01;36m\x1b[Kget_parameter\x1b[m\x1b[K(const std::string & name) const;\n'}
+[2.392677] (collision_test) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.392710] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:647:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kconst string&\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<char>&\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[2.392746] (collision_test) StderrLine: {'line': b'  647 | ter(\x1b[01;36m\x1b[Kconst std::string & name\x1b[m\x1b[K) const;\n'}
+[2.392782] (collision_test) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[2.392814] (collision_test) StderrLine: {'line': b'\n'}
+[2.392846] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool rclcpp::Node::get_parameter(const string&, rclcpp::Parameter&) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.392880] (collision_test) StderrLine: {'line': b'  666 |   \x1b[01;36m\x1b[Kget_parameter\x1b[m\x1b[K(const std::string & name, rclcpp::Parameter & parameter) const;\n'}
+[2.392917] (collision_test) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.392952] (collision_test) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:666:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 1 provided\n'}
+[2.408753] (-) TimerEvent: {}
+[2.509260] (-) TimerEvent: {}
+[2.610180] (-) TimerEvent: {}
+[2.710919] (-) TimerEvent: {}
+[2.811202] (-) TimerEvent: {}
+[2.911699] (-) TimerEvent: {}
+[3.012126] (-) TimerEvent: {}
+[3.112555] (-) TimerEvent: {}
+[3.212879] (-) TimerEvent: {}
+[3.313188] (-) TimerEvent: {}
+[3.413562] (-) TimerEvent: {}
+[3.513893] (-) TimerEvent: {}
+[3.614274] (-) TimerEvent: {}
+[3.714589] (-) TimerEvent: {}
+[3.814939] (-) TimerEvent: {}
+[3.915277] (-) TimerEvent: {}
+[4.015682] (-) TimerEvent: {}
+[4.116214] (-) TimerEvent: {}
+[4.216806] (-) TimerEvent: {}
+[4.317415] (-) TimerEvent: {}
+[4.418001] (-) TimerEvent: {}
+[4.518517] (-) TimerEvent: {}
+[4.618889] (-) TimerEvent: {}
+[4.719290] (-) TimerEvent: {}
+[4.819790] (-) TimerEvent: {}
+[4.920330] (-) TimerEvent: {}
+[5.020827] (-) TimerEvent: {}
+[5.121279] (-) TimerEvent: {}
+[5.221765] (-) TimerEvent: {}
+[5.322222] (-) TimerEvent: {}
+[5.422588] (-) TimerEvent: {}
+[5.523180] (-) TimerEvent: {}
+[5.623616] (-) TimerEvent: {}
+[5.724084] (-) TimerEvent: {}
+[5.824825] (-) TimerEvent: {}
+[5.925404] (-) TimerEvent: {}
+[6.026222] (-) TimerEvent: {}
+[6.127129] (-) TimerEvent: {}
+[6.227799] (-) TimerEvent: {}
+[6.322178] (collision_test) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1\n'}
+[6.322437] (collision_test) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2\n'}
+[6.322647] (collision_test) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[6.325106] (collision_test) CommandEnded: {'returncode': 2}
+[6.327876] (-) TimerEvent: {}
+[6.366912] (collision_test) JobEnded: {'identifier': 'collision_test', 'rc': 2}
+[6.378041] (-) EventReactorShutdown: {}

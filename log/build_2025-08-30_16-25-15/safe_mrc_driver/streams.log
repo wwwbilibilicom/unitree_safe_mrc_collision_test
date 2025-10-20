@@ -1,0 +1,52 @@
+[0.010s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver -- -j20 -l20
+[0.052s] [35m[1mConsolidate compiler generated dependencies of target safe_mrc[0m
+[0.070s] [ 25%] [32mBuilding CXX object CMakeFiles/safe_mrc.dir/src/safe_mrc.cpp.o[0m
+[0.339s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:[m[K In member function ‘[01m[Kvoid safe_mrc::SafeMRC::packCmd(uint8_t*)[m[K’:
+[0.339s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:129:12:[m[K [01;31m[Kerror: [m[Kreference to ‘[01m[KHEAD0[m[K’ is ambiguous
+[0.340s]   129 |   out10[0]=[01;31m[KHEAD0[m[K; out10[1]=HEAD1;
+[0.340s]       |            [01;31m[K^~~~~[m[K
+[0.340s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:9:19:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr const uint8_t safe_mrc::{anonymous}::HEAD0[m[K’
+[0.340s]     9 | constexpr uint8_t [01;36m[KHEAD0[m[K = 0xFE;
+[0.340s]       |                   [01;36m[K^~~~~[m[K
+[0.340s] In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:4[m[K:
+[0.340s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h:59:19:[m[K [01;36m[Knote: [m[K                ‘[01m[Kconstexpr const uint8_t safe_mrc::HEAD0[m[K’
+[0.340s]    59 | constexpr uint8_t [01;36m[KHEAD0[m[K = 0xFE;
+[0.340s]       |                   [01;36m[K^~~~~[m[K
+[0.340s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:129:28:[m[K [01;31m[Kerror: [m[Kreference to ‘[01m[KHEAD1[m[K’ is ambiguous
+[0.340s]   129 |   out10[0]=HEAD0; out10[1]=[01;31m[KHEAD1[m[K;
+[0.340s]       |                            [01;31m[K^~~~~[m[K
+[0.341s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:10:19:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr const uint8_t safe_mrc::{anonymous}::HEAD1[m[K’
+[0.341s]    10 | constexpr uint8_t [01;36m[KHEAD1[m[K = 0xEE;
+[0.341s]       |                   [01;36m[K^~~~~[m[K
+[0.341s] In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:4[m[K:
+[0.341s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h:60:19:[m[K [01;36m[Knote: [m[K                ‘[01m[Kconstexpr const uint8_t safe_mrc::HEAD1[m[K’
+[0.341s]    60 | constexpr uint8_t [01;36m[KHEAD1[m[K = 0xEE;
+[0.341s]       |                   [01;36m[K^~~~~[m[K
+[0.341s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:[m[K In member function ‘[01m[Kbool safe_mrc::SafeMRC::unpackStream(std::vector<unsigned char>&, safe_mrc::State&)[m[K’:
+[0.341s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:142:18:[m[K [01;31m[Kerror: [m[Kreference to ‘[01m[KHEAD0[m[K’ is ambiguous
+[0.341s]   142 |     if(buf[idx]!=[01;31m[KHEAD0[m[K || buf[idx+1]!=HEAD1){ idx++; continue; }
+[0.341s]       |                  [01;31m[K^~~~~[m[K
+[0.341s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:9:19:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr const uint8_t safe_mrc::{anonymous}::HEAD0[m[K’
+[0.341s]     9 | constexpr uint8_t [01;36m[KHEAD0[m[K = 0xFE;
+[0.342s]       |                   [01;36m[K^~~~~[m[K
+[0.342s] In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:4[m[K:
+[0.342s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h:59:19:[m[K [01;36m[Knote: [m[K                ‘[01m[Kconstexpr const uint8_t safe_mrc::HEAD0[m[K’
+[0.342s]    59 | constexpr uint8_t [01;36m[KHEAD0[m[K = 0xFE;
+[0.342s]       |                   [01;36m[K^~~~~[m[K
+[0.342s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:142:39:[m[K [01;31m[Kerror: [m[Kreference to ‘[01m[KHEAD1[m[K’ is ambiguous
+[0.342s]   142 |     if(buf[idx]!=HEAD0 || buf[idx+1]!=[01;31m[KHEAD1[m[K){ idx++; continue; }
+[0.342s]       |                                       [01;31m[K^~~~~[m[K
+[0.342s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:10:19:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr const uint8_t safe_mrc::{anonymous}::HEAD1[m[K’
+[0.342s]    10 | constexpr uint8_t [01;36m[KHEAD1[m[K = 0xEE;
+[0.342s]       |                   [01;36m[K^~~~~[m[K
+[0.342s] In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:4[m[K:
+[0.342s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/include/safe_mrc/safe_mrc_protocol.h:60:19:[m[K [01;36m[Knote: [m[K                ‘[01m[Kconstexpr const uint8_t safe_mrc::HEAD1[m[K’
+[0.343s]    60 | constexpr uint8_t [01;36m[KHEAD1[m[K = 0xEE;
+[0.343s]       |                   [01;36m[K^~~~~[m[K
+[0.343s] [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:144:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kfr[m[K’ was not declared in this scope
+[0.343s]   144 |     memcpy(&frame, [01;31m[Kfr[m[K, sizeof(MRCFdkFrame));
+[0.343s]       |                    [01;31m[K^~[m[K
+[0.404s] gmake[2]: *** [CMakeFiles/safe_mrc.dir/build.make:76: CMakeFiles/safe_mrc.dir/src/safe_mrc.cpp.o] Error 1
+[0.404s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/safe_mrc.dir/all] Error 2
+[0.404s] gmake: *** [Makefile:146: all] Error 2
+[0.407s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver' returned '2': AMENT_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_driver -- -j20 -l20

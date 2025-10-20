@@ -1,0 +1,19 @@
+[100%] Built target unitree_actuator_node
+-- Install configuration: "Debug"
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/unitree_actuator_hardware/unitree_actuator_node
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/libUnitreeMotorSDK_Linux64.so
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/ament_index/resource_index/package_run_dependencies/unitree_actuator_hardware
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/ament_index/resource_index/parent_prefix_path/unitree_actuator_hardware
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/ament_prefix_path.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/path.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/path.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.bash
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.sh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.zsh
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.dsv
+-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.dsv
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/ament_index/resource_index/packages/unitree_actuator_hardware
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/cmake/unitree_actuator_hardwareConfig.cmake
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/cmake/unitree_actuator_hardwareConfig-version.cmake
+-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.xml

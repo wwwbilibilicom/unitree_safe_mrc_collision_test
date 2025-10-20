@@ -1,0 +1,12 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::controlLoop()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:208:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcontrol_loop_intialized_[m[K’ was not declared in this scope
+  208 |     if(![01;31m[Kcontrol_loop_intialized_[m[K)
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Krcl_interfaces::msg::SetParametersResult UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::parameterUpdateCallback(const std::vector<rclcpp::Parameter>&)[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:371:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kmotor_cmd_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpub_motor_cmd_[m[K’?
+  371 |                 [01;31m[Kmotor_cmd_[m[K.kp = 0;
+      |                 [01;31m[K^~~~~~~~~~[m[K
+      |                 [32m[Kpub_motor_cmd_[m[K
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

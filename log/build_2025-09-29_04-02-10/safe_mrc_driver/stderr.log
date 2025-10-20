@@ -1,0 +1,6 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:[m[K In member function ‘[01m[Kbool safe_mrc::SafeMRC::unpackStream(std::vector<unsigned char>&, safe_mrc::State&)[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:144:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kfull_count[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  144 |   static size_t [01;35m[Kfull_count[m[K = 0;
+      |                 [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:[m[K At global scope:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_driver/src/safe_mrc.cpp:144:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kfull_count[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]

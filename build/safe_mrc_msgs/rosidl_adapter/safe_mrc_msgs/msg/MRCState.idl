@@ -1,0 +1,41 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from safe_mrc_msgs/msg/MRCState.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module safe_mrc_msgs {
+  module msg {
+    struct MRCState {
+      builtin_interfaces::msg::Time stamp;
+
+      uint8 id;
+
+      uint8 mode;
+
+      uint8 collision;
+
+      @verbatim (language="comment", text=
+        "Python: int32/65535.0")
+      float encoder;
+
+      @verbatim (language="comment", text=
+        "Python: int32/1000.0")
+      float velocity;
+
+      @verbatim (language="comment", text=
+        "Python: int16/1000.0")
+      float current;
+
+      uint16 crc_recv;
+
+      uint16 crc_calc;
+
+      boolean crc_ok;
+
+      @verbatim (language="comment", text=
+        "Hz, 发送循环测得")
+      float frequency;
+    };
+  };
+};

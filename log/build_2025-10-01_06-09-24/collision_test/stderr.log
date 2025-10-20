@@ -1,0 +1,17 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:7:7:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kclass UnitreeActuatorSafeMRCCollisionTest::BandpassFilter[m[K’
+    7 | class [01;31m[KBandpassFilter[m[K {
+      |       [01;31m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:20:7:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kclass UnitreeActuatorSafeMRCCollisionTest::BandpassFilter[m[K’
+   20 | class [01;36m[KBandpassFilter[m[K {
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:58:7:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kclass UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode[m[K’
+   58 | class [01;31m[KCollisionTestNode[m[K : public rclcpp::Node {
+      |       [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/include/collision_test/collision_test_node.hpp:36:7:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kclass UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode[m[K’
+   36 | class [01;36m[KCollisionTestNode[m[K : public rclcpp::Node {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

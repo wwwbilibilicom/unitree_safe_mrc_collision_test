@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target unitree_actuator_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/unitree_actuator_node.dir/src/unitree_actuator_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable unitree_actuator_node[0m
+[100%] Built target unitree_actuator_node

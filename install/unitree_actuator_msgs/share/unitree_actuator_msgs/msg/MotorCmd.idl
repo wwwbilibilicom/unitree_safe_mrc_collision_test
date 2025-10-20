@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from unitree_actuator_msgs/msg/MotorCmd.msg
+// generated code does not contain a copyright notice
+
+
+module unitree_actuator_msgs {
+  module msg {
+    struct MotorCmd {
+      uint16 id;
+
+      uint16 mode;
+
+      float tau;
+
+      float dq;
+
+      float q;
+
+      float kp;
+
+      float kd;
+
+      float offset;
+
+      float frequency;
+    };
+  };
+};

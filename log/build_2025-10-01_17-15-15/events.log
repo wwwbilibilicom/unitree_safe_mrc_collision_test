@@ -1,0 +1,156 @@
+[0.000000] (-) TimerEvent: {}
+[0.000986] (-) JobUnselected: {'identifier': 'collision_test'}
+[0.001077] (-) JobUnselected: {'identifier': 'safe_mrc_driver'}
+[0.001134] (-) JobUnselected: {'identifier': 'safe_mrc_msgs'}
+[0.001363] (-) JobUnselected: {'identifier': 'unitree_actuator_msgs'}
+[0.001433] (unitree_actuator_hardware) JobQueued: {'identifier': 'unitree_actuator_hardware', 'dependencies': OrderedDict([('unitree_actuator_msgs', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs')])}
+[0.001476] (unitree_actuator_hardware) JobStarted: {'identifier': 'unitree_actuator_hardware'}
+[0.014251] (unitree_actuator_hardware) JobProgress: {'identifier': 'unitree_actuator_hardware', 'progress': 'cmake'}
+[0.014828] (unitree_actuator_hardware) JobProgress: {'identifier': 'unitree_actuator_hardware', 'progress': 'build'}
+[0.015354] (unitree_actuator_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware', '--', '-j20', '-l20'], 'cwd': '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '8ac584b3d38c'), ('GIT_ASKPASS', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.103.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-526b49a2-b07b-4fde-ba6d-a4bfc52ad2bd.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-61e05203-95d2-49f5-aea6-28416f4a4651.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-61e05203-95d2-49f5-aea6-28416f4a4651.sock","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', 'unix:0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f3fe75edbad21300.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/c2122a53b9b1baa05d83f6c1c51bde00/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-9e15a8b947.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-61e05203-95d2-49f5-aea6-28416f4a4651.sock'), ('AMENT_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble')]), 'shell': False}
+[0.082303] (unitree_actuator_hardware) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/unitree_actuator_node.dir/src/unitree_actuator_node.cpp.o\x1b[0m\n'}
+[0.100045] (-) TimerEvent: {}
+[0.200664] (-) TimerEvent: {}
+[0.301280] (-) TimerEvent: {}
+[0.402142] (-) TimerEvent: {}
+[0.502850] (-) TimerEvent: {}
+[0.603349] (-) TimerEvent: {}
+[0.703776] (-) TimerEvent: {}
+[0.804438] (-) TimerEvent: {}
+[0.905089] (-) TimerEvent: {}
+[1.005931] (-) TimerEvent: {}
+[1.106272] (-) TimerEvent: {}
+[1.206831] (-) TimerEvent: {}
+[1.307270] (-) TimerEvent: {}
+[1.407666] (-) TimerEvent: {}
+[1.508250] (-) TimerEvent: {}
+[1.609064] (-) TimerEvent: {}
+[1.709674] (-) TimerEvent: {}
+[1.810151] (-) TimerEvent: {}
+[1.910679] (-) TimerEvent: {}
+[2.011137] (-) TimerEvent: {}
+[2.111848] (-) TimerEvent: {}
+[2.212549] (-) TimerEvent: {}
+[2.313173] (-) TimerEvent: {}
+[2.413876] (-) TimerEvent: {}
+[2.514479] (-) TimerEvent: {}
+[2.614858] (-) TimerEvent: {}
+[2.715228] (-) TimerEvent: {}
+[2.815687] (-) TimerEvent: {}
+[2.916122] (-) TimerEvent: {}
+[3.016645] (-) TimerEvent: {}
+[3.117108] (-) TimerEvent: {}
+[3.217601] (-) TimerEvent: {}
+[3.318341] (-) TimerEvent: {}
+[3.418823] (-) TimerEvent: {}
+[3.519342] (-) TimerEvent: {}
+[3.619968] (-) TimerEvent: {}
+[3.720443] (-) TimerEvent: {}
+[3.820991] (-) TimerEvent: {}
+[3.921660] (-) TimerEvent: {}
+[4.022155] (-) TimerEvent: {}
+[4.122684] (-) TimerEvent: {}
+[4.223442] (-) TimerEvent: {}
+[4.324082] (-) TimerEvent: {}
+[4.426161] (-) TimerEvent: {}
+[4.526849] (-) TimerEvent: {}
+[4.627709] (-) TimerEvent: {}
+[4.728324] (-) TimerEvent: {}
+[4.829274] (-) TimerEvent: {}
+[4.930165] (-) TimerEvent: {}
+[5.030912] (-) TimerEvent: {}
+[5.131485] (-) TimerEvent: {}
+[5.232073] (-) TimerEvent: {}
+[5.332669] (-) TimerEvent: {}
+[5.433394] (-) TimerEvent: {}
+[5.534218] (-) TimerEvent: {}
+[5.635008] (-) TimerEvent: {}
+[5.735594] (-) TimerEvent: {}
+[5.835959] (-) TimerEvent: {}
+[5.936265] (-) TimerEvent: {}
+[6.036685] (-) TimerEvent: {}
+[6.137115] (-) TimerEvent: {}
+[6.237659] (-) TimerEvent: {}
+[6.338334] (-) TimerEvent: {}
+[6.438983] (-) TimerEvent: {}
+[6.539721] (-) TimerEvent: {}
+[6.640465] (-) TimerEvent: {}
+[6.741004] (-) TimerEvent: {}
+[6.841477] (-) TimerEvent: {}
+[6.942000] (-) TimerEvent: {}
+[7.042471] (-) TimerEvent: {}
+[7.142951] (-) TimerEvent: {}
+[7.243307] (-) TimerEvent: {}
+[7.343730] (-) TimerEvent: {}
+[7.444247] (-) TimerEvent: {}
+[7.544750] (-) TimerEvent: {}
+[7.645187] (-) TimerEvent: {}
+[7.745806] (-) TimerEvent: {}
+[7.846425] (-) TimerEvent: {}
+[7.947029] (-) TimerEvent: {}
+[8.047436] (-) TimerEvent: {}
+[8.147980] (-) TimerEvent: {}
+[8.248372] (-) TimerEvent: {}
+[8.348787] (-) TimerEvent: {}
+[8.449196] (-) TimerEvent: {}
+[8.549577] (-) TimerEvent: {}
+[8.650029] (-) TimerEvent: {}
+[8.750401] (-) TimerEvent: {}
+[8.850733] (-) TimerEvent: {}
+[8.951040] (-) TimerEvent: {}
+[9.051356] (-) TimerEvent: {}
+[9.151676] (-) TimerEvent: {}
+[9.251948] (-) TimerEvent: {}
+[9.352226] (-) TimerEvent: {}
+[9.452550] (-) TimerEvent: {}
+[9.552974] (-) TimerEvent: {}
+[9.653238] (-) TimerEvent: {}
+[9.753589] (-) TimerEvent: {}
+[9.853953] (-) TimerEvent: {}
+[9.954466] (-) TimerEvent: {}
+[10.055058] (-) TimerEvent: {}
+[10.155584] (-) TimerEvent: {}
+[10.256078] (-) TimerEvent: {}
+[10.356526] (-) TimerEvent: {}
+[10.456920] (-) TimerEvent: {}
+[10.557339] (-) TimerEvent: {}
+[10.658044] (-) TimerEvent: {}
+[10.758518] (-) TimerEvent: {}
+[10.859147] (-) TimerEvent: {}
+[10.959901] (-) TimerEvent: {}
+[10.998503] (unitree_actuator_hardware) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable unitree_actuator_node\x1b[0m\n'}
+[11.060128] (-) TimerEvent: {}
+[11.160736] (-) TimerEvent: {}
+[11.261492] (-) TimerEvent: {}
+[11.362745] (-) TimerEvent: {}
+[11.463746] (-) TimerEvent: {}
+[11.564608] (-) TimerEvent: {}
+[11.665516] (-) TimerEvent: {}
+[11.704068] (unitree_actuator_hardware) StdoutLine: {'line': b'[100%] Built target unitree_actuator_node\n'}
+[11.723541] (unitree_actuator_hardware) CommandEnded: {'returncode': 0}
+[11.760520] (unitree_actuator_hardware) JobProgress: {'identifier': 'unitree_actuator_hardware', 'progress': 'install'}
+[11.765641] (-) TimerEvent: {}
+[11.773606] (unitree_actuator_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware'], 'cwd': '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '8ac584b3d38c'), ('GIT_ASKPASS', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib:/usr/local/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.103.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-526b49a2-b07b-4fde-ba6d-a4bfc52ad2bd.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/6f17636121051a53c88d3e605c491d22af2ba755/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('DEBUGINFOD_URLS', ''), ('COLCON_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-61e05203-95d2-49f5-aea6-28416f4a4651.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-61e05203-95d2-49f5-aea6-28416f4a4651.sock","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', 'unix:0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f3fe75edbad21300.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/c2122a53b9b1baa05d83f6c1c51bde00/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-9e15a8b947.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-61e05203-95d2-49f5-aea6-28416f4a4651.sock'), ('AMENT_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/unitree_actuator_hardware'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs/local/lib/python3.10/dist-packages:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_msgs:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/collision_test:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_driver:/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs:/opt/ros/humble')]), 'shell': False}
+[11.785806] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Install configuration: "Debug"\n'}
+[11.786142] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/unitree_actuator_hardware/unitree_actuator_node\n'}
+[11.807682] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/unitree_actuator_hardware/unitree_actuator_node" to ""\n'}
+[11.808053] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/lib/libUnitreeMotorSDK_Linux64.so\n'}
+[11.808273] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/ament_index/resource_index/package_run_dependencies/unitree_actuator_hardware\n'}
+[11.808383] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/ament_index/resource_index/parent_prefix_path/unitree_actuator_hardware\n'}
+[11.808471] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/ament_prefix_path.sh\n'}
+[11.808554] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/ament_prefix_path.dsv\n'}
+[11.808634] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/path.sh\n'}
+[11.808713] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/environment/path.dsv\n'}
+[11.808795] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.bash\n'}
+[11.808873] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.sh\n'}
+[11.808956] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.zsh\n'}
+[11.809036] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/local_setup.dsv\n'}
+[11.809112] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.dsv\n'}
+[11.809199] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/ament_index/resource_index/packages/unitree_actuator_hardware\n'}
+[11.809289] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/cmake/unitree_actuator_hardwareConfig.cmake\n'}
+[11.809380] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/cmake/unitree_actuator_hardwareConfig-version.cmake\n'}
+[11.809460] (unitree_actuator_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/unitree_actuator_hardware/share/unitree_actuator_hardware/package.xml\n'}
+[11.811128] (unitree_actuator_hardware) CommandEnded: {'returncode': 0}
+[11.865800] (-) TimerEvent: {}
+[11.877415] (unitree_actuator_hardware) JobEnded: {'identifier': 'unitree_actuator_hardware', 'rc': 0}
+[11.878445] (-) EventReactorShutdown: {}

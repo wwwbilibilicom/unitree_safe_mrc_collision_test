@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target collision_test_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o[0m
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::controlLoop()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:216:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+  216 |     [01;31m[Kfreq_calculator_[m[K.sampleFrequency();
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishEmergencyStop()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:302:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+  302 |   motor_cmd.frequency = [01;31m[Kfreq_calculator_[m[K.getFrequency();
+      |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishMotorNormalCommands()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:319:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+  319 |   motor_cmd.frequency = [01;31m[Kfreq_calculator_[m[K.getFrequency();
+      |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishResetMotorCommands()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:336:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kfreq_calculator_[m[K’ was not declared in this scope
+  336 |   motor_cmd.frequency = [01;31m[Kfreq_calculator_[m[K.getFrequency();
+      |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

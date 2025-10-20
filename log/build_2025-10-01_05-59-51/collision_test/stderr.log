@@ -1,0 +1,6 @@
+/usr/bin/ld: CMakeFiles/collision_test_node.dir/src/main.cpp.o: in function `void __gnu_cxx::new_allocator<UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode>::construct<UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode>(UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode*)':
+/usr/include/c++/11/ext/new_allocator.h:162: undefined reference to `UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::CollisionTestNode()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:183: collision_test_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

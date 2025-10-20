@@ -1,0 +1,44 @@
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/main.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kcollision_test_node.hpp: No such file or directory
+    2 | #include [01;31m[K"collision_test_node.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:90: CMakeFiles/collision_test_node.dir/src/main.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::BandpassFilter::initializeFilter()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:59:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass std::deque<double>[m[K’ has no member named ‘[01m[Kreserve[m[K’
+   59 |         buffer_.[01;31m[Kreserve[m[K(buffer_size_);
+      |                 [01;31m[K^~~~~~~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kbool UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::detectCollision()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:169:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing MotorState = struct unitree_actuator_msgs::msg::MotorState_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct unitree_actuator_msgs::msg::MotorState_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kiq[m[K’; did you mean ‘[01m[Kdq[m[K’?
+  169 |             double current_signal = latest_motor_state_.[01;31m[Kiq[m[K;
+      |                                                         [01;31m[K^~[m[K
+      |                                                         [32m[Kdq[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:23[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:1[m[K:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::controlLoop()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:220:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing MotorState = struct unitree_actuator_msgs::msg::MotorState_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct unitree_actuator_msgs::msg::MotorState_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kiq[m[K’; did you mean ‘[01m[Kdq[m[K’?
+  220 |                         latest_motor_state_.[01;31m[Kiq[m[K, collision_detected_ ? "true" : "false");
+      |                                             [01;31m[K^~[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishEmergencyStop()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:239:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct safe_mrc_msgs::msg::MRCCmd_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kcurrent_a[m[K’; did you mean ‘[01m[Kcurrent[m[K’?
+  239 |         mrc_cmd.[01;31m[Kcurrent_a[m[K = 0.0;  // 零电流
+      |                 [01;31m[K^~~~~~~~~[m[K
+      |                 [32m[Kcurrent[m[K
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishNormalCommands()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:260:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct safe_mrc_msgs::msg::MRCCmd_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kcurrent_a[m[K’; did you mean ‘[01m[Kcurrent[m[K’?
+  260 |         mrc_cmd.[01;31m[Kcurrent_a[m[K = 0.0;  // 可以根据需要调整
+      |                 [01;31m[K^~~~~~~~~[m[K
+      |                 [32m[Kcurrent[m[K
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,254 @@
+[0.011s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_msgs -DCMAKE_INSTALL_PREFIX=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs
+[0.129s] -- The C compiler identification is GNU 11.4.0
+[0.211s] -- The CXX compiler identification is GNU 11.4.0
+[0.220s] -- Detecting C compiler ABI info
+[0.312s] -- Detecting C compiler ABI info - done
+[0.319s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.320s] -- Detecting C compile features
+[0.321s] -- Detecting C compile features - done
+[0.324s] -- Detecting CXX compiler ABI info
+[0.421s] -- Detecting CXX compiler ABI info - done
+[0.428s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.428s] -- Detecting CXX compile features
+[0.428s] -- Detecting CXX compile features - done
+[0.434s] -- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.600s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.4") found components: Interpreter 
+[0.679s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.682s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.689s] -- Found rosidl_adapter: 3.1.3 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.733s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.767s] -- Found builtin_interfaces: 1.2.0 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.972s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.142s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.338s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.358s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.4", minimum required is "3.6") 
+[1.361s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.380s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.4", minimum required is "3.5") 
+[1.381s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.381s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.381s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.396s] -- Found PythonExtra: .so  
+[1.433s] -- Found ament_lint_auto: 0.12.4 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.450s] -- Added test 'lint_cmake' to check CMake code style
+[1.452s] -- Added test 'xmllint' to check XML markup files
+[1.454s] -- Configuring done
+[1.475s] -- Generating done
+[1.476s] -- Build files have been written to: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs
+[1.482s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/safe_mrc_msgs -DCMAKE_INSTALL_PREFIX=/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs
+[1.483s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs -- -j20 -l20
+[1.518s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.535s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.548s] [  5%] Built target ament_cmake_python_copy_safe_mrc_msgs
+[1.725s] running egg_info
+[1.725s] creating safe_mrc_msgs.egg-info
+[1.725s] writing safe_mrc_msgs.egg-info/PKG-INFO
+[1.726s] writing dependency_links to safe_mrc_msgs.egg-info/dependency_links.txt
+[1.726s] writing top-level names to safe_mrc_msgs.egg-info/top_level.txt
+[1.726s] writing manifest file 'safe_mrc_msgs.egg-info/SOURCES.txt'
+[1.727s] reading manifest file 'safe_mrc_msgs.egg-info/SOURCES.txt'
+[1.727s] writing manifest file 'safe_mrc_msgs.egg-info/SOURCES.txt'
+[1.753s] [  5%] Built target ament_cmake_python_build_safe_mrc_msgs_egg
+[1.804s] [ 10%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_generator_c.dir/rosidl_generator_c/safe_mrc_msgs/msg/detail/mrc_cmd__functions.c.o[0m
+[1.804s] [ 10%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_generator_c.dir/rosidl_generator_c/safe_mrc_msgs/msg/detail/mrc_state__functions.c.o[0m
+[1.853s] [ 10%] Built target safe_mrc_msgs__cpp
+[1.857s] [ 12%] [32m[1mLinking C shared library libsafe_mrc_msgs__rosidl_generator_c.so[0m
+[1.862s] [ 15%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.862s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.865s] [ 20%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.904s] [ 20%] Built target safe_mrc_msgs__rosidl_generator_c
+[1.914s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.914s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.918s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.188s] [ 30%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/safe_mrc_msgs/msg/mrc_cmd__type_support.cpp.o[0m
+[2.188s] [ 33%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/safe_mrc_msgs/msg/mrc_state__type_support.cpp.o[0m
+[2.219s] [ 35%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/safe_mrc_msgs/msg/detail/mrc_cmd__type_support.cpp.o[0m
+[2.219s] [ 38%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/safe_mrc_msgs/msg/detail/mrc_state__type_support.cpp.o[0m
+[2.251s] [ 41%] [32m[1mLinking CXX shared library libsafe_mrc_msgs__rosidl_typesupport_c.so[0m
+[2.256s] [ 46%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/safe_mrc_msgs/msg/detail/mrc_cmd__type_support.c.o[0m
+[2.257s] [ 43%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/safe_mrc_msgs/msg/detail/mrc_state__type_support.c.o[0m
+[2.312s] [ 48%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/safe_mrc_msgs/msg/mrc_cmd__type_support.cpp.o[0m
+[2.315s] [ 51%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/safe_mrc_msgs/msg/mrc_state__type_support.cpp.o[0m
+[2.322s] [ 53%] [32m[1mLinking C shared library libsafe_mrc_msgs__rosidl_typesupport_introspection_c.so[0m
+[2.330s] [ 53%] Built target safe_mrc_msgs__rosidl_typesupport_c
+[2.341s] [ 56%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/safe_mrc_msgs/msg/detail/mrc_cmd__type_support_c.cpp.o[0m
+[2.341s] [ 58%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/safe_mrc_msgs/msg/detail/mrc_state__type_support_c.cpp.o[0m
+[2.374s] [ 64%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/safe_mrc_msgs/msg/detail/dds_fastrtps/mrc_state__type_support.cpp.o[0m
+[2.375s] [ 64%] Built target safe_mrc_msgs__rosidl_typesupport_introspection_c
+[2.376s] [ 64%] [32mBuilding CXX object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/safe_mrc_msgs/msg/detail/dds_fastrtps/mrc_cmd__type_support.cpp.o[0m
+[2.672s] [ 66%] [32m[1mLinking CXX shared library libsafe_mrc_msgs__rosidl_typesupport_cpp.so[0m
+[2.713s] [ 69%] [32m[1mLinking CXX shared library libsafe_mrc_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[2.720s] [ 69%] Built target safe_mrc_msgs__rosidl_typesupport_cpp
+[2.768s] [ 69%] Built target safe_mrc_msgs__rosidl_typesupport_introspection_cpp
+[2.780s] [ 71%] [32m[1mLinking CXX shared library libsafe_mrc_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[2.808s] [ 74%] [32m[1mLinking CXX shared library libsafe_mrc_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.854s] [ 74%] Built target safe_mrc_msgs__rosidl_typesupport_fastrtps_c
+[2.875s] [ 74%] Built target safe_mrc_msgs__rosidl_typesupport_fastrtps_cpp
+[2.891s] [ 74%] Built target safe_mrc_msgs
+[2.911s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.276s] [ 76%] Built target safe_mrc_msgs__py
+[3.297s] [ 79%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_generator_py.dir/rosidl_generator_py/safe_mrc_msgs/msg/_mrc_cmd_s.c.o[0m
+[3.297s] [ 82%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_generator_py.dir/rosidl_generator_py/safe_mrc_msgs/msg/_mrc_state_s.c.o[0m
+[3.376s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/safe_mrc_msgs/libsafe_mrc_msgs__rosidl_generator_py.so[0m
+[3.417s] [ 84%] Built target safe_mrc_msgs__rosidl_generator_py
+[3.441s] [ 87%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/safe_mrc_msgs/_safe_mrc_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.441s] [ 89%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/safe_mrc_msgs/_safe_mrc_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[3.442s] [ 92%] [32mBuilding C object CMakeFiles/safe_mrc_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/safe_mrc_msgs/_safe_mrc_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.515s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.535s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.542s] [100%] [32m[1mLinking C shared library rosidl_generator_py/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.552s] [100%] Built target safe_mrc_msgs__rosidl_typesupport_fastrtps_c__pyext
+[3.573s] [100%] Built target safe_mrc_msgs__rosidl_typesupport_introspection_c__pyext
+[3.578s] [100%] Built target safe_mrc_msgs__rosidl_typesupport_c__pyext
+[3.589s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs -- -j20 -l20
+[3.683s] Invoking command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs
+[3.690s] -- Install configuration: ""
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/ament_index/resource_index/rosidl_interfaces/safe_mrc_msgs
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/mrc_state.h
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__struct.h
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__functions.h
+[3.690s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__type_support.h
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__struct.h
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__type_support.h
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__functions.c
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__functions.c
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__functions.h
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/mrc_cmd.h
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/library_path.sh
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/library_path.dsv
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_generator_c.so
+[3.691s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_generator_c.so" to ""
+[3.691s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs
+[3.691s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg
+[3.691s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.692s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__rosidl_typesupport_fastrtps_c.h
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__rosidl_typesupport_fastrtps_c.h
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_fastrtps_c.so
+[3.692s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[3.692s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs
+[3.692s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.692s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__type_support.c
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__rosidl_typesupport_introspection_c.h
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__rosidl_typesupport_introspection_c.h
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__type_support.c
+[3.692s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_introspection_c.so
+[3.692s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_introspection_c.so" to ""
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_c.so
+[3.693s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_c.so" to ""
+[3.693s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs
+[3.693s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg
+[3.693s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__traits.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__builder.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__struct.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__builder.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__traits.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__struct.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/mrc_cmd.hpp
+[3.693s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/mrc_state.hpp
+[3.693s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs
+[3.693s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg
+[3.693s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/dds_fastrtps
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.694s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.694s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs
+[3.694s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg
+[3.694s] -- Up-to-date: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__type_support.cpp
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__type_support.cpp
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_state__rosidl_typesupport_introspection_cpp.hpp
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/include/safe_mrc_msgs/safe_mrc_msgs/msg/detail/mrc_cmd__rosidl_typesupport_introspection_cpp.hpp
+[3.694s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_introspection_cpp.so
+[3.694s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_cpp.so
+[3.695s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_typesupport_cpp.so" to ""
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/pythonpath.sh
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/pythonpath.dsv
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs-0.0.0-py3.10.egg-info
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/_safe_mrc_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[3.695s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/_mrc_cmd_s.c
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/_mrc_state_s.c
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/_mrc_cmd.py
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/_mrc_state.py
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/__init__.py
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/_safe_mrc_msgs_s.ep.rosidl_typesupport_c.c
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/libsafe_mrc_msgs__rosidl_generator_py.so
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/_safe_mrc_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.696s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/__init__.py
+[3.730s] Listing '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs'...
+[3.730s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/__init__.py'...
+[3.730s] Listing '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg'...
+[3.730s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/__init__.py'...
+[3.730s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/_mrc_cmd.py'...
+[3.730s] Compiling '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/msg/_mrc_state.py'...
+[3.733s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.733s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.733s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.733s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.733s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.734s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/local/lib/python3.10/dist-packages/safe_mrc_msgs/safe_mrc_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_generator_py.so
+[3.734s] -- Set runtime path of "/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/lib/libsafe_mrc_msgs__rosidl_generator_py.so" to ""
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/msg/MRCCmd.idl
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/msg/MRCState.idl
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/msg/MRCCmd.msg
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/msg/MRCState.msg
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/ament_index/resource_index/package_run_dependencies/safe_mrc_msgs
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/ament_index/resource_index/parent_prefix_path/safe_mrc_msgs
+[3.734s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/ament_prefix_path.sh
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/ament_prefix_path.dsv
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/path.sh
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/environment/path.dsv
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/local_setup.bash
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/local_setup.sh
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/local_setup.zsh
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/local_setup.dsv
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/package.dsv
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/ament_index/resource_index/packages/safe_mrc_msgs
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_generator_cExport.cmake
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_generator_cExport-noconfig.cmake
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.735s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_cExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_generator_cppExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_cppExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_generator_pyExport.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/export_safe_mrc_msgs__rosidl_generator_pyExport-noconfig.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/rosidl_cmake-extras.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.736s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[3.737s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[3.737s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.737s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.737s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgsConfig.cmake
+[3.737s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/cmake/safe_mrc_msgsConfig-version.cmake
+[3.737s] -- Installing: /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/install/safe_mrc_msgs/share/safe_mrc_msgs/package.xml
+[3.740s] Invoked command in '/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/build/safe_mrc_msgs

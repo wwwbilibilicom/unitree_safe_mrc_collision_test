@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target collision_test_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o[0m
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:[m[K In member function ‘[01m[Kvoid UnitreeActuatorSafeMRCCollisionTest::CollisionTestNode::publishCommands()[m[K’:
+[01m[K/home/wenbo/lab_dev/openarm/unitree_safe_mrc_collision_test/collision_test/src/collision_test_node.cpp:267:9:[m[K [01;31m[Kerror: [m[K‘[01m[KpublishNormalCommands[m[K’ was not declared in this scope; did you mean ‘[01m[KpublishMRCNormalCommands[m[K’?
+  267 |         [01;31m[KpublishNormalCommands[m[K();
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+      |         [32m[KpublishMRCNormalCommands[m[K
+gmake[2]: *** [CMakeFiles/collision_test_node.dir/build.make:76: CMakeFiles/collision_test_node.dir/src/collision_test_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/collision_test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
